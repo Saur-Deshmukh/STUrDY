@@ -1,0 +1,1000 @@
+[
+    {
+        "exam_type": "ielts",
+        "title": "IELTS Preparation Roadmap",
+        "description": "A step-by-step preparation path from understanding the IELTS exam to building accuracy, speed, and test-day confidence.",
+        "nodes": [
+            {
+                "title": "Understand the IELTS Format and Check Your Baseline",
+                "description": "Learn the test structure, scoring rules, timing, and the differences between Academic and General Training. Then take a diagnostic practice test to identify your strongest and weakest sections before starting targeted study.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=tOFm-zoI6-w",
+                    "https://www.youtube.com/watch?v=j16s7ay3Bsw"
+                ],
+                "order_index": 0
+            },
+            {
+                "title": "Build Core Vocabulary and Grammar",
+                "description": "Strengthen the grammar patterns and vocabulary that support all four modules, especially sentence variety, collocations, and accuracy. This helps you write and speak more clearly while also improving comprehension in listening and reading.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=THFu-O86qGw",
+                    "https://www.youtube.com/watch?v=ncS6Z7WhcVw"
+                ],
+                "order_index": 1
+            },
+            {
+                "title": "Master Listening Fundamentals",
+                "description": "Practice predicting answers, spotting paraphrases, and handling different accents and question types. Strong listening habits reduce careless mistakes and help you stay focused through all four sections of the audio.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=FxEM8EQ3Z68",
+                    "https://www.youtube.com/watch?v=RGFSM_P2At0"
+                ],
+                "order_index": 2
+            },
+            {
+                "title": "Strengthen Reading Speed and Accuracy",
+                "description": "Learn scanning, skimming, keyword tracking, and question-type strategies for passages under time pressure. This section rewards method, so improving technique matters just as much as reading ability.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=5jrvd6Nx_qk",
+                    "https://www.youtube.com/watch?v=80V-6a0hpwE"
+                ],
+                "order_index": 3
+            },
+            {
+                "title": "Learn IELTS Writing Task 1 Structure",
+                "description": "Understand how to write clear introductions, overviews, and well-organized body paragraphs for Task 1. A consistent structure helps you avoid missing key features and keeps your response focused.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=oTe_2hmSHvw",
+                    "https://www.youtube.com/watch?v=TzLyARGcTEA"
+                ],
+                "order_index": 4
+            },
+            {
+                "title": "Practice Task 1 Charts, Maps, and Processes",
+                "description": "Work through the common visual formats and learn how to compare data, describe changes, and highlight trends objectively. This builds flexibility so you can handle any Task 1 prompt confidently.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=E3U1Y1jgGls",
+                    "https://www.youtube.com/watch?v=XU5sMqd2eP0"
+                ],
+                "order_index": 5
+            },
+            {
+                "title": "Develop IELTS Writing Task 2 Essay Skills",
+                "description": "Practice analyzing the question, planning ideas quickly, and writing a clear opinion or discussion essay. Task 2 carries major weight, so strong organization and task response are essential for a high score.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=dbNVbIA8Os0",
+                    "https://www.youtube.com/watch?v=Zx-JcXsbUqQ"
+                ],
+                "order_index": 6
+            },
+            {
+                "title": "Improve Speaking Part 1 Fluency",
+                "description": "Answer short personal questions naturally with clear pronunciation, simple structure, and extended responses. This part sets the tone for the speaking test, so confidence and fluency matter from the start.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=OyPvI_NxZU8",
+                    "https://www.youtube.com/watch?v=Wuxt-NzrHLk"
+                ],
+                "order_index": 7
+            },
+            {
+                "title": "Practice Speaking Part 2 and Part 3 Responses",
+                "description": "Train yourself to speak continuously for two minutes in Part 2 and give deeper, opinion-based answers in Part 3. These parts test coherence, vocabulary range, and the ability to organize thoughts under pressure.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=N3x1cvJoy38",
+                    "https://www.youtube.com/watch?v=u0BuspOplJw"
+                ],
+                "order_index": 8
+            },
+            {
+                "title": "Do Timed Section Practice and Error Analysis",
+                "description": "Move from untimed learning to timed drills for listening, reading, writing, and speaking. Review every mistake carefully so you can spot repeated weaknesses and fix them before full mocks.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=RGFSM_P2At0",
+                    "https://www.youtube.com/watch?v=HRiIX72f4J0"
+                ],
+                "order_index": 9
+            },
+            {
+                "title": "Take Full Mock Tests and Final Revision",
+                "description": "Simulate the real exam under strict timing, then refine your strategy based on your mock performance. Focus the last phase on revision, common mistakes, pacing, and test-day execution so you enter the exam calm and ready.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=NXJa7GFjY3U",
+                    "https://www.youtube.com/watch?v=cQ-kYU3uSP0"
+                ],
+                "order_index": 10
+            }
+        ]
+    },
+    {
+        "exam_type": "gre",
+        "title": "Step‑by‑Step GRE Preparation Roadmap",
+        "description": "A structured journey from diagnostic to exam‑day readiness, covering core concepts, section‑wise mastery, practice, and test strategy for the GRE General Test.",
+        "nodes": [
+            {
+                "title": "Understand the GRE exam",
+                "description": "Learn the structure, sections, timing, and scoring of the GRE so you know what to expect on test day. This clarity helps you set realistic goals, choose resources, and prioritize your effort between Verbal, Quant, and AWA.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=RS9sVBNUV9o",
+                    "https://www.youtube.com/watch?v=pV8HWEw9p3Q"
+                ],
+                "order_index": 0
+            },
+            {
+                "title": "Take a diagnostic test",
+                "description": "Take a full‑length official GRE practice test under timed conditions to identify your baseline score and weakest sections. Use the results to plan how much time you need for Verbal, Quant, and AWA, and which topics require more work.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=8e1qfQmwl3o",
+                    "https://www.youtube.com/watch?v=dmUT-gBstnk",
+                    "https://www.youtube.com/watch?v=0ifhgkxHYaA"
+                ],
+                "order_index": 1
+            },
+            {
+                "title": "Set score target and schedule",
+                "description": "Define your target GRE score based on your graduate programs’ requirements and decide how many weeks or months you will study. Build a weekly schedule that balances learning concepts, drilling questions, reviewing mistakes, and taking full‑length mocks.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=WOgjYqpB9lY",
+                    "https://www.youtube.com/watch?v=2x4e0YlwjxU",
+                    "https://www.youtube.com/watch?v=XrL_4UAUvUo"
+                ],
+                "order_index": 2
+            },
+            {
+                "title": "Build core math fundamentals",
+                "description": "Review arithmetic, algebra, geometry, and basic statistics so you can confidently tackle GRE Quant topics. Solid fundamentals reduce careless errors and speed up problem‑solving, especially in comparison and word‑problem questions.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=z6lbrzaCbdk",
+                    "https://www.youtube.com/watch?v=dmUT-gBstnk",
+                    "https://www.youtube.com/watch?v=2x4e0YlwjxU"
+                ],
+                "order_index": 3
+            },
+            {
+                "title": "Master GRE vocabulary and reading",
+                "description": "Use frequency‑based lists and spaced‑repetition flashcards to learn common GRE words and practice skimming passages for main ideas, tone, and evidence. Strong vocabulary and reading skills directly lift your Verbal score and make RC questions easier to decode.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=pV8HWEw9p3Q",
+                    "https://www.youtube.com/watch?v=1ccnjucMTz0",
+                    "https://www.youtube.com/watch?v=uvldTJydSWI"
+                ],
+                "order_index": 4
+            },
+            {
+                "title": "Master Quantitative Reasoning",
+                "description": "Practice all Quant question types—quantitative comparison, multiple choice, numeric entry, and data interpretation—with timed sets and error logs. Focus on recognizing patterns, avoiding traps, and deciding when to skip or estimate.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=dmUT-gBstnk",
+                    "https://www.youtube.com/watch?v=2x4e0YlwjxU",
+                    "https://www.youtube.com/watch?v=XrL_4UAUvUo"
+                ],
+                "order_index": 5
+            },
+            {
+                "title": "Master Verbal Reasoning",
+                "description": "Drill Reading Comprehension, Text Completion, and Sentence Equivalence questions daily, analyzing why answers are correct or wrong. Verbal mastery comes from consistent exposure to complex passages and precise vocabulary use.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=uvldTJydSWI"
+                ],
+                "order_index": 6
+            },
+            {
+                "title": "Learn AWA essay structure",
+                "description": "Study templates for both the Issue and Argument essays so you can write a clear introduction, body with 2–3 arguments, and brief conclusion within 30 minutes. Following a reliable structure lets you focus on ideas and language instead of planning from scratch.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=0ifhgkxHYaA",
+                    "https://www.youtube.com/watch?v=1ccnjucMTz0",
+                    "https://www.youtube.com/watch?v=8e1qfQmwl3o"
+                ],
+                "order_index": 7
+            },
+            {
+                "title": "Practice under timed conditions",
+                "description": "Solve timed section‑wise sets (Verbal and Quant) to build stamina and accuracy, marking difficult questions to review later. Timed practice trains your pacing and reduces test‑day anxiety by making the exam feel familiar.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=dmUT-gBstnk",
+                    "https://www.youtube.com/watch?v=uvldTJydSWI"
+                ],
+                "order_index": 8
+            },
+            {
+                "title": "Take full‑length mock tests",
+                "description": "Take at least 4–6 full‑length GRE practice tests with the same timing and breaks as the real exam, then analyze every mistake in a log. Mocks reveal your actual score, stamina limits, and recurring errors so you can refine your strategy.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=8e1qfQmwl3o",
+                    "https://www.youtube.com/watch?v=dmUT-gBstnk"
+                ],
+                "order_index": 9
+            },
+            {
+                "title": "Improve your weaknesses",
+                "description": "Use your error log to classify mistakes by topic (e.g., geometry, RC inference, vocabulary) and design targeted drills for weak areas. Focused improvement on 2–3 weak topics can give a larger score jump than spreading effort evenly.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=z6lbrzaCbdk",
+                    "https://www.youtube.com/watch?v=uvldTJydSWI"
+                ],
+                "order_index": 10
+            },
+            {
+                "title": "Optimize time management and skipping",
+                "description": "Practice making quick decisions on whether to solve, skip, or flag questions so you finish each section without rushing at the end. Effective time management often means skipping 1–2 hard questions early and returning if time permits.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=WOgjYqpB9lY",
+                    "https://www.youtube.com/watch?v=dmUT-gBstnk",
+                    "https://www.youtube.com/watch?v=uvldTJydSWI"
+                ],
+                "order_index": 11
+            },
+            {
+                "title": "Revise core concepts and formulas",
+                "description": "Create a short revision sheet of key quant formulas, verbal question‑type strategies, and AWA templates and review them daily in the last 2–3 weeks. High‑frequency review helps recall accuracy and prevents you from forgetting fundamentals under pressure.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=z6lbrzaCbdk",
+                    "https://www.youtube.com/watch?v=2x4e0YlwjxU",
+                    "https://www.youtube.com/watch?v=1ccnjucMTz0"
+                ],
+                "order_index": 12
+            },
+            {
+                "title": "Simulate test‑day conditions",
+                "description": "Take 1–2 final full‑length mocks in a quiet space at the same time of day as your real GRE, with breaks and no interruptions. Treating practice tests exactly like the real exam helps you manage nerves, energy, and focus on test day.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=8e1qfQmwl3o",
+                    "https://www.youtube.com/watch?v=dmUT-gBstnk"
+                ],
+                "order_index": 13
+            },
+            {
+                "title": "Final revision and test‑day strategy",
+                "description": "In the last week, limit new questions and focus on reviewing mistakes, formulas, flashcards, and AWA templates. Decide your test‑day tactics—order of sections, pacing goals, and when to skip—so you enter the exam with a clear plan.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=0ifhgkxHYaA",
+                    "https://www.youtube.com/watch?v=8e1qfQmwl3o",
+                    "https://www.youtube.com/watch?v=WOgjYqpB9lY"
+                ],
+                "order_index": 14
+            },
+            {
+                "title": "Stay healthy and confident",
+                "description": "Prioritize sleep, nutrition, and light exercise in the days before the exam to keep your mind sharp and reduce anxiety. Confidence built by consistent practice and realistic expectations often has as much impact on your score as last‑minute cramming.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=8e1qfQmwl3o",
+                    "https://www.youtube.com/watch?v=pV8HWEw9p3Q"
+                ],
+                "order_index": 15
+            }
+        ]
+    },
+    {
+        "exam_type": "gmat",
+        "title": "GMAT Focus Edition Preparation Roadmap: Beginner to Exam-Ready",
+        "description": "Structured 12-step journey covering exam basics, diagnostics, fundamentals, section mastery, practice, mocks, and final strategies to build skills and confidence for GMAT success.",
+        "nodes": [
+            {
+                "title": "Understand GMAT Focus Edition Structure and Scoring",
+                "description": "Learn the complete structure of the GMAT Focus Edition including sections, timing, scoring, and question types. This foundational knowledge allows you to set realistic goals and develop an effective study plan tailored to the current exam format.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=477qt9LiSrc",
+                    "https://www.youtube.com/watch?v=xUW3dDESyK4",
+                    "https://www.youtube.com/watch?v=yGgTO0JEoRw",
+                    "https://www.youtube.com/watch?v=AV-dJJfewj0",
+                    "https://www.youtube.com/watch?v=T_DO3SbwtX4",
+                    "https://www.youtube.com/watch?v=Bxw59IwG4MY"
+                ],
+                "order_index": 0
+            },
+            {
+                "title": "Take Initial Diagnostic Test",
+                "description": "Complete an official GMAT Focus diagnostic test to evaluate your current performance across Quant, Verbal, and Data Insights. Analyze results thoroughly to pinpoint strengths and weaknesses for a personalized preparation strategy.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=37qintPMh4o",
+                    "https://www.youtube.com/watch?v=yL4RRNcpalQ",
+                    "https://www.youtube.com/watch?v=VmWXAoNMIyc",
+                    "https://www.youtube.com/watch?v=a7ky5zFLKMo",
+                    "https://www.youtube.com/watch?v=UnHxdWPIMpc"
+                ],
+                "order_index": 1
+            },
+            {
+                "title": "Master Quantitative Reasoning Fundamentals",
+                "description": "Build core math skills in arithmetic, algebra, and number properties required for GMAT Quant. Focus on conceptual understanding to solve problems efficiently and avoid common calculation traps.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=1-6w4gvxPio",
+                    "https://www.youtube.com/watch?v=CeZ45a2fucI",
+                    "https://www.youtube.com/watch?v=DfoK59HOI2s",
+                    "https://www.youtube.com/watch?v=mkNYKd8_q6o",
+                    "https://www.youtube.com/watch?v=0WvOke2a9lc"
+                ],
+                "order_index": 2
+            },
+            {
+                "title": "Develop Advanced Quantitative Strategies",
+                "description": "Learn sophisticated problem-solving techniques for complex Quant questions including word problems and geometry. Master time-saving shortcuts and logical approaches to achieve high accuracy under time pressure.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=FReTwVUnMrM",
+                    "https://www.youtube.com/watch?v=VAQAe2qtlhs",
+                    "https://www.youtube.com/watch?v=B0A2zCWU4B8",
+                    "https://www.youtube.com/watch?v=7xtzPqgM0J4",
+                    "https://www.youtube.com/watch?v=sFntqYl5phk"
+                ],
+                "order_index": 3
+            },
+            {
+                "title": "Excel in Reading Comprehension",
+                "description": "Master strategies for tackling GMAT Reading Comprehension passages and questions. Learn active reading techniques, passage mapping, and how to identify main ideas and inferences quickly.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=jUNnNEkpkug",
+                    "https://www.youtube.com/watch?v=Py1o2chTN58",
+                    "https://www.youtube.com/watch?v=SqWSPllwYJI",
+                    "https://www.youtube.com/watch?v=mPXRopkkbmY",
+                    "https://www.youtube.com/watch?v=fIX4fVLUDgs"
+                ],
+                "order_index": 4
+            },
+            {
+                "title": "Master Critical Reasoning Techniques",
+                "description": "Develop skills to analyze arguments, identify assumptions, and evaluate strengthen/weaken questions in GMAT Verbal. Use structured approaches to boost accuracy on all CR question types.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=mR346Xb8JPs",
+                    "https://www.youtube.com/watch?v=QOKU2kHN4uw",
+                    "https://www.youtube.com/watch?v=nnDi9qz5vNo",
+                    "https://www.youtube.com/watch?v=bdmUlVdOrfE",
+                    "https://www.youtube.com/watch?v=EoLRyrV-QUg"
+                ],
+                "order_index": 5
+            },
+            {
+                "title": "Conquer Data Sufficiency Questions",
+                "description": "Learn the systematic approach to Data Sufficiency in the Data Insights section. Practice evaluating statements logically without full calculations to save time and improve precision.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=YPb38wBdhJM",
+                    "https://www.youtube.com/watch?v=RaQSxuGHbxg",
+                    "https://www.youtube.com/watch?v=7CriBGtCG4E",
+                    "https://www.youtube.com/watch?v=7hZBtGXITww",
+                    "https://www.youtube.com/watch?v=oWHyokiTN38"
+                ],
+                "order_index": 6
+            },
+            {
+                "title": "Master Multi-Source Reasoning and Other DI Formats",
+                "description": "Develop strategies for Graphics Interpretation, Table Analysis, Two-Part Analysis, and Multi-Source Reasoning. Focus on efficient data extraction and logical integration across sources.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=QAn98HkpDDE",
+                    "https://www.youtube.com/watch?v=0cttINzaUxA",
+                    "https://www.youtube.com/watch?v=JU-Nrt2D1Cw",
+                    "https://www.youtube.com/watch?v=aojSKyvjVHs",
+                    "https://www.youtube.com/watch?v=0qPZVeiShC4"
+                ],
+                "order_index": 7
+            },
+            {
+                "title": "Implement Effective Time Management",
+                "description": "Learn pacing techniques for each GMAT section to complete all questions without rushing. Master strategies to allocate time wisely and avoid common timing pitfalls during the exam.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=YF_UXCW5Ra8",
+                    "https://www.youtube.com/watch?v=gsyngkoDooA",
+                    "https://www.youtube.com/watch?v=ivXg32x8YbQ",
+                    "https://www.youtube.com/watch?v=Ax4SYdAp-0o",
+                    "https://www.youtube.com/watch?v=0rx81VwzPWA"
+                ],
+                "order_index": 8
+            },
+            {
+                "title": "Conduct Full-Length Mock Tests",
+                "description": "Take regular official mock exams under simulated test conditions. Analyze performance in detail to track progress and refine your test-taking approach.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=7vzXjZo75UE",
+                    "https://www.youtube.com/watch?v=4tJpyphaQH0",
+                    "https://www.youtube.com/watch?v=rD0VZzivTeM",
+                    "https://www.youtube.com/watch?v=svSjWxvg7qE",
+                    "https://www.youtube.com/watch?v=ouXOGlo-How"
+                ],
+                "order_index": 9
+            },
+            {
+                "title": "Target Weak Areas with Error Logs",
+                "description": "Create and maintain an error log to identify recurring mistakes. Develop targeted practice plans to address specific weaknesses across all sections for consistent improvement.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=Fq4UoHwDIH4",
+                    "https://www.youtube.com/watch?v=P_V1agw94wQ",
+                    "https://www.youtube.com/watch?v=87JRV1ZXx8E",
+                    "https://www.youtube.com/watch?v=Ttohst1lKOA",
+                    "https://www.youtube.com/watch?v=ezJ92yK1-dk"
+                ],
+                "order_index": 10
+            },
+            {
+                "title": "Final Revision and Test Day Preparation",
+                "description": "Review key concepts, formulas, and strategies in a structured revision plan. Learn test-day tips including mindset, logistics, and last-minute techniques to perform at your peak.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=B2yE4BZVJ90",
+                    "https://www.youtube.com/watch?v=V8Gz3VaqdFk",
+                    "https://www.youtube.com/watch?v=GnMsQQaA35A",
+                    "https://www.youtube.com/watch?v=e058xr4hFMU",
+                    "https://www.youtube.com/watch?v=vQ_qc9BN2NQ"
+                ],
+                "order_index": 11
+            }
+        ]
+    },
+    {
+        "exam_type": "toefl",
+        "title": "TOEFL Mastery Roadmap: Beginner to Exam-Ready",
+        "description": "A complete step-by-step preparation journey covering exam fundamentals, section-specific mastery, intensive practice, and final strategies to achieve your target TOEFL score.",
+        "nodes": [
+            {
+                "title": "Understand TOEFL Exam Format and Scoring",
+                "description": "Learn the full test structure, sections, timing, question types, and updated scoring system. This builds a clear roadmap and eliminates surprises on exam day.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=dQgONH2mRA4",
+                    "https://www.youtube.com/watch?v=3h6DZTaK3EU",
+                    "https://www.youtube.com/watch?v=ODpfmVSaO1I",
+                    "https://www.youtube.com/watch?v=IhtX4w_DQfc",
+                    "https://www.youtube.com/watch?v=vQZRwXmHBmI"
+                ],
+                "order_index": 0
+            },
+            {
+                "title": "Take a Diagnostic Test to Identify Weaknesses",
+                "description": "Complete a full timed diagnostic TOEFL practice test. Analyze results to create a personalized study plan targeting your specific weak areas.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=oygHNmHfaIk",
+                    "https://www.youtube.com/watch?v=JokRCmVcXaQ",
+                    "https://www.youtube.com/watch?v=1wmkDrX51l4"
+                ],
+                "order_index": 1
+            },
+            {
+                "title": "Build Essential TOEFL Vocabulary",
+                "description": "Master 500+ high-frequency academic words using flashcards and context. Strong vocabulary improves comprehension and performance across every section.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=fE0W18Yz9hM",
+                    "https://www.youtube.com/watch?v=jCcMqRcq-kc"
+                ],
+                "order_index": 2
+            },
+            {
+                "title": "Master Reading Section Strategies",
+                "description": "Learn skimming, scanning, inference, and question-type techniques for academic passages. Practice builds speed and accuracy under time pressure.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=ablnkj6v5YQ",
+                    "https://www.youtube.com/watch?v=eKaVhOnMjm8",
+                    "https://www.youtube.com/watch?v=eNkAaM9kDkA",
+                    "https://www.youtube.com/watch?v=InH3JtIJ7Tg",
+                    "https://www.youtube.com/watch?v=ZfJXyGkDLZc"
+                ],
+                "order_index": 3
+            },
+            {
+                "title": "Improve Listening Comprehension and Note-Taking",
+                "description": "Train on lectures and conversations while developing efficient note-taking. This ensures you capture main ideas and details for accurate responses.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=4LCSnq8FiBU",
+                    "https://www.youtube.com/watch?v=TDPDtrLxT-c",
+                    "https://www.youtube.com/watch?v=Y9ztHoKJDxs",
+                    "https://www.youtube.com/watch?v=g11MhYcC0B4",
+                    "https://www.youtube.com/watch?v=h0eankJDIqE"
+                ],
+                "order_index": 4
+            },
+            {
+                "title": "Develop Speaking Skills and Response Strategies",
+                "description": "Practice independent and integrated tasks focusing on fluency, pronunciation, and clear organization. Record yourself for self-evaluation and refinement.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=Gxyo1gSJFRM",
+                    "https://www.youtube.com/watch?v=8ZObuGNltUY",
+                    "https://www.youtube.com/watch?v=0dBhoQjoVW4",
+                    "https://www.youtube.com/watch?v=kj5J_jGypQo"
+                ],
+                "order_index": 5
+            },
+            {
+                "title": "Enhance Writing Techniques for Integrated and Academic Tasks",
+                "description": "Master essay templates, paraphrasing, and structure for both writing tasks. Focus on coherence, grammar, and strong supporting examples.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=vSoKOIgb7kw",
+                    "https://www.youtube.com/watch?v=I3JR2-kMe14",
+                    "https://www.youtube.com/watch?v=layI6sGwbbg"
+                ],
+                "order_index": 6
+            },
+            {
+                "title": "Practice Integrated Skills Across Sections",
+                "description": "Synthesize information from reading/listening into speaking and writing tasks. Targeted practice builds the unique TOEFL integration skills.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=09mPcpAg4y4",
+                    "https://www.youtube.com/watch?v=FECE0Kekl7g",
+                    "https://www.youtube.com/watch?v=TnPrCQs-NLo"
+                ],
+                "order_index": 7
+            },
+            {
+                "title": "Master Time Management and Pacing",
+                "description": "Learn section-specific timing strategies and practice with strict timers. Builds stamina and prevents rushing or unfinished sections.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=YAKgDHWiQ-4",
+                    "https://www.youtube.com/watch?v=GLt0k4hVXzA",
+                    "https://www.youtube.com/watch?v=D4op4qp9MB0"
+                ],
+                "order_index": 8
+            },
+            {
+                "title": "Conduct Sectional Drills and Targeted Practice",
+                "description": "Complete focused drills on each section to reinforce strategies. Builds confidence and solidifies skills before full mocks.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=7TMsVlWXlZE",
+                    "https://www.youtube.com/watch?v=njL86TkjK6E"
+                ],
+                "order_index": 9
+            },
+            {
+                "title": "Take Full-Length Mock Tests",
+                "description": "Simulate real exam conditions with weekly full timed mocks. Experience complete test flow and pressure to track overall progress.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=o31EwWvVBqU",
+                    "https://www.youtube.com/watch?v=__7CblkQMpw",
+                    "https://www.youtube.com/watch?v=2jN5Md-ZvFU",
+                    "https://www.youtube.com/watch?v=wkjgXnRLQ28"
+                ],
+                "order_index": 10
+            },
+            {
+                "title": "Analyze Mock Results and Address Weak Areas",
+                "description": "Review every error in mocks, identify patterns, and apply targeted drills. Turns mistakes into score improvements.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=N7sPb1P0Khc"
+                ],
+                "order_index": 11
+            },
+            {
+                "title": "Learn Advanced Tips and Avoid Common Pitfalls",
+                "description": "Discover expert strategies and common traps to maximize your score. Fine-tune approach for peak performance.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=ablnkj6v5YQ",
+                    "https://www.youtube.com/watch?v=eKaVhOnMjm8",
+                    "https://www.youtube.com/watch?v=eNkAaM9kDkA",
+                    "https://www.youtube.com/watch?v=InH3JtIJ7Tg",
+                    "https://www.youtube.com/watch?v=ZfJXyGkDLZc"
+                ],
+                "order_index": 12
+            },
+            {
+                "title": "Final Revision and Exam Day Preparation",
+                "description": "Lightly review templates, strategies, and notes. Prepare mentally and logistically for test day to perform confidently.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=B77aluM_h88",
+                    "https://www.youtube.com/watch?v=fO4U24DsaGE",
+                    "https://www.youtube.com/watch?v=c4FVQqOJceI",
+                    "https://www.youtube.com/watch?v=D6WKKwNSWu4"
+                ],
+                "order_index": 13
+            }
+        ]
+    },
+    {
+        "exam_type": "duolingo_det",
+        "title": "Duolingo English Test (DET) Preparation Roadmap: Beginner to Exam-Ready",
+        "description": "A complete step-by-step journey designed to take you from understanding the adaptive DET format to mastering all skills, practicing under real conditions, and walking into the exam with confidence and strategies to achieve your target score.",
+        "nodes": [
+            {
+                "title": "Understand the Duolingo English Test Format and Scoring",
+                "description": "Study the adaptive structure, all 13+ question types, timing, scoring system, and test rules. This foundational step eliminates surprises, helps you anticipate challenges, and allows you to focus preparation on high-impact areas.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=v5SsL7Oqxrg",
+                    "https://www.youtube.com/watch?v=VttOg1fbsa8",
+                    "https://www.youtube.com/watch?v=8BxvfOKqMzM",
+                    "https://www.youtube.com/watch?v=NDWbPeuSbGA",
+                    "https://www.youtube.com/watch?v=5l1ZCM-4ViI"
+                ],
+                "order_index": 0
+            },
+            {
+                "title": "Take a Diagnostic Practice Test",
+                "description": "Complete a full-length timed practice test simulating real DET conditions. Review your results to identify current strengths, weaknesses, and baseline score so you can build a targeted study plan.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=o_3hkC2ZUTs",
+                    "https://www.youtube.com/watch?v=ivfAUHhvXQw",
+                    "https://www.youtube.com/watch?v=b7MEqQo6Yjw",
+                    "https://www.youtube.com/watch?v=JQ3mQXPjtuY",
+                    "https://www.youtube.com/watch?v=UuBcsFen4AU"
+                ],
+                "order_index": 1
+            },
+            {
+                "title": "Build Core Vocabulary and Grammar Fundamentals",
+                "description": "Master high-frequency DET vocabulary, collocations, fake-word recognition, and essential grammar rules. Strong fundamentals support every question type and directly improve speed and accuracy across reading, writing, and speaking.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=BiDWVQJVTL8",
+                    "https://www.youtube.com/watch?v=ciSERisw1hs",
+                    "https://www.youtube.com/watch?v=m5-ap9A2clM",
+                    "https://www.youtube.com/watch?v=4T3M_YzFQv8",
+                    "https://www.youtube.com/watch?v=KXw4QnoOh84"
+                ],
+                "order_index": 2
+            },
+            {
+                "title": "Master Reading Skills for DET",
+                "description": "Practice Read and Complete (C-test), Fill in the Blanks, and Read & Select tasks with timed drills. Build contextual understanding and rapid gap-filling skills to maximize reading section accuracy and overall score.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=X76TcmE1rvw",
+                    "https://www.youtube.com/watch?v=38y_ywO-GOU",
+                    "https://www.youtube.com/watch?v=4ZjHE7qc9h0",
+                    "https://www.youtube.com/watch?v=ykCefkhB2Go"
+                ],
+                "order_index": 3
+            },
+            {
+                "title": "Enhance Listening Comprehension and Dictation",
+                "description": "Train with Listen & Type, Listen then Speak, and dictation exercises across accents. Improve auditory processing, spelling accuracy, and quick response skills essential for listening-heavy DET questions.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=U-JinOFeU1M",
+                    "https://www.youtube.com/watch?v=_soJ_eAqUbk",
+                    "https://www.youtube.com/watch?v=k2pC84OleYs",
+                    "https://www.youtube.com/watch?v=JwgKgj8OjS0",
+                    "https://www.youtube.com/watch?v=MbYle5iOi4Q"
+                ],
+                "order_index": 4
+            },
+            {
+                "title": "Develop Speaking Fluency and Pronunciation",
+                "description": "Practice Read Aloud, Speak About the Photo, Interactive Speaking, and open-response tasks. Focus on clear pronunciation, natural fluency, and structured answers within strict time limits to boost speaking subscores.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=hxY949p-IRg",
+                    "https://www.youtube.com/watch?v=nFJCjcLFb4M",
+                    "https://www.youtube.com/watch?v=PJdjqyJF1ts",
+                    "https://www.youtube.com/watch?v=t_YlhbeS7A4",
+                    "https://www.youtube.com/watch?v=tLz0l4lM8VA"
+                ],
+                "order_index": 5
+            },
+            {
+                "title": "Improve Writing Skills for Photo Descriptions and Summaries",
+                "description": "Drill Write About the Photo, Interactive Writing, and summary tasks. Emphasize grammar accuracy, vocabulary range, organization, and concise expression to produce high-scoring responses under pressure.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=BR5yajfopLQ",
+                    "https://www.youtube.com/watch?v=okA32rIi89E",
+                    "https://www.youtube.com/watch?v=2g638SNScyM",
+                    "https://www.youtube.com/watch?v=AfizyxLHitI",
+                    "https://www.youtube.com/watch?v=2GmAmomj9UY"
+                ],
+                "order_index": 6
+            },
+            {
+                "title": "Learn Effective Test-Taking Strategies",
+                "description": "Master proven techniques for every question type, adaptive navigation, and common pitfalls. These strategies help you stay calm, maximize points, and adapt quickly during the real exam.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=yVnCYlmv0gs",
+                    "https://www.youtube.com/watch?v=VvRQA7_MiBQ",
+                    "https://www.youtube.com/watch?v=Jo0u4eHVEgg",
+                    "https://www.youtube.com/watch?v=nCV2iwCl-k4",
+                    "https://www.youtube.com/watch?v=IQIBfnasGo8"
+                ],
+                "order_index": 7
+            },
+            {
+                "title": "Practice Time Management Techniques",
+                "description": "Learn precise timing strategies for each task type and how to maintain pace in the adaptive format. Effective time control prevents rushing, reduces errors, and ensures you complete every section strongly.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=lwuOQ0eeX6g",
+                    "https://www.youtube.com/watch?v=OSjIYk0hb9M",
+                    "https://www.youtube.com/watch?v=Nu8OsDWyMKw",
+                    "https://www.youtube.com/watch?v=f6AYvpFZcBQ",
+                    "https://www.youtube.com/watch?v=0D8nHUXYAw4"
+                ],
+                "order_index": 8
+            },
+            {
+                "title": "Conduct Full-Length Mock Tests",
+                "description": "Take multiple complete practice exams under exact test conditions with no breaks. Build stamina, apply all strategies, and track score improvement to simulate real exam pressure.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=UuBcsFen4AU"
+                ],
+                "order_index": 9
+            },
+            {
+                "title": "Analyze Performance and Address Weaknesses",
+                "description": "Review every mock test in detail, categorize errors by skill and question type, then target weak areas with focused drills. This data-driven approach turns weaknesses into strengths before test day.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=s9GlR8dCZAs",
+                    "https://www.youtube.com/watch?v=g7PY8_tdOwU",
+                    "https://www.youtube.com/watch?v=l_-HXfzIc1A",
+                    "https://www.youtube.com/watch?v=VvRQA7_MiBQ",
+                    "https://www.youtube.com/watch?v=2GmAmomj9UY"
+                ],
+                "order_index": 10
+            },
+            {
+                "title": "Final Revision and Exam Day Preparation",
+                "description": "Review high-yield topics, key strategies, and mental checklists. Prepare your testing environment, equipment, and mindset so you enter the exam calm, focused, and fully ready to perform at your best.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=NDWbPeuSbGA",
+                    "https://www.youtube.com/watch?v=IQIBfnasGo8",
+                    "https://www.youtube.com/watch?v=8BxvfOKqMzM",
+                    "https://www.youtube.com/watch?v=660NrlU1yZE",
+                    "https://www.youtube.com/watch?v=5l1ZCM-4ViI"
+                ],
+                "order_index": 11
+            }
+        ]
+    },
+    {
+        "exam_type": "lsat",
+        "title": "LSAT Preparation Roadmap: From Beginner to Exam-Ready",
+        "description": "A comprehensive step-by-step journey to master the LSAT, focusing on Logical Reasoning (two scored sections), Reading Comprehension, Argumentative Writing, practice, and strategy to achieve a competitive score.",
+        "nodes": [
+            {
+                "title": "Understand the LSAT Exam Format and Scoring",
+                "description": "Study the current LSAT structure with two Logical Reasoning sections, one Reading Comprehension section, an unscored variable section, and separate Argumentative Writing. Review scoring scales, percentiles, and law school requirements. This foundation sets realistic goals and shapes your entire study plan.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=VoHaiGgIWbY",
+                    "https://www.youtube.com/watch?v=wiW2g8lhdI0",
+                    "https://www.youtube.com/watch?v=kXjnAmn5Zqg",
+                    "https://www.youtube.com/watch?v=L5EwxNEF7vY",
+                    "https://www.youtube.com/watch?v=7DukQaGmrRk",
+                    "https://www.youtube.com/watch?v=UMylOQn7DwA"
+                ],
+                "order_index": 0
+            },
+            {
+                "title": "Take an Initial Diagnostic LSAT Test",
+                "description": "Complete a full-length official PrepTest under timed, simulated exam conditions without prior study. Score it accurately to establish your baseline. This reveals starting strengths and weaknesses to customize your preparation roadmap.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=xetYx4eQaPU",
+                    "https://www.youtube.com/watch?v=8qSfm0-GqRw",
+                    "https://www.youtube.com/watch?v=As5bOTpOP9E",
+                    "https://www.youtube.com/watch?v=qcRpUMNkkGQ",
+                    "https://www.youtube.com/watch?v=je2D3JkFT80"
+                ],
+                "order_index": 1
+            },
+            {
+                "title": "Analyze Diagnostic Results and Set Goals",
+                "description": "Break down your diagnostic by section and question type to spot error patterns. Set specific score targets based on desired law schools. This analysis prioritizes high-impact study areas for maximum score gains.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=aHFhySG0V6E",
+                    "https://www.youtube.com/watch?v=zhYFEI1jM-Q",
+                    "https://www.youtube.com/watch?v=0UKTaTVKfOY",
+                    "https://www.youtube.com/watch?v=maLvYeWhzXY",
+                    "https://www.youtube.com/watch?v=Yi7xgPW443I"
+                ],
+                "order_index": 2
+            },
+            {
+                "title": "Build Logical Reasoning Fundamentals",
+                "description": "Master argument structure, premises, conclusions, and core question types in Logical Reasoning. Practice identifying key components in stimuli. These basics are essential since LR accounts for two scored sections and most of your score.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=6OOM92tWVMg",
+                    "https://www.youtube.com/watch?v=M1d0_HhoBZc",
+                    "https://www.youtube.com/watch?v=uywHnsMelJg",
+                    "https://www.youtube.com/watch?v=BGtgsK6Tmdk",
+                    "https://www.youtube.com/watch?v=DXhMp9J1oFA"
+                ],
+                "order_index": 3
+            },
+            {
+                "title": "Advanced Logical Reasoning Strategies",
+                "description": "Learn advanced techniques for assumption, flaw, strengthen/weaken, and parallel questions. Develop anticipation and efficient elimination methods. This elevates accuracy and speed in the heavily weighted LR sections.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=siIL3qGmANE",
+                    "https://www.youtube.com/watch?v=upFfrlDqG88",
+                    "https://www.youtube.com/watch?v=5zuM7lRsHK0",
+                    "https://www.youtube.com/watch?v=_UtplA3Y4ic",
+                    "https://www.youtube.com/watch?v=vhdmSvvHyVU"
+                ],
+                "order_index": 4
+            },
+            {
+                "title": "Master Reading Comprehension Fundamentals",
+                "description": "Develop active reading, passage structure analysis, and question strategies for Reading Comprehension. Focus on main ideas, author's attitude, and inferences. These skills ensure strong performance in the RC section.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=guAslu6nl0c",
+                    "https://www.youtube.com/watch?v=hCr7nmv2agQ",
+                    "https://www.youtube.com/watch?v=wgIN0YimDow",
+                    "https://www.youtube.com/watch?v=Q0nHBdkK0rw",
+                    "https://www.youtube.com/watch?v=2iBDQ06XzBo"
+                ],
+                "order_index": 5
+            },
+            {
+                "title": "Advanced Reading Comprehension Techniques",
+                "description": "Refine mapping, inference, and comparative passage strategies for complex RC material. Practice handling dense or unfamiliar topics efficiently. These techniques maximize accuracy under time pressure.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=rtpk6XxDqN4",
+                    "https://www.youtube.com/watch?v=8Jp6FfFadds",
+                    "https://www.youtube.com/watch?v=0ZIfEoWt_dQ"
+                ],
+                "order_index": 6
+            },
+            {
+                "title": "Implement Time Management and Pacing Strategies",
+                "description": "Learn section pacing, question skipping decisions, and focus techniques for the timed LSAT. Practice timed drills to build efficiency and stamina. Proper time management prevents rushing and significantly raises your score.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=yJwChvsXVpo",
+                    "https://www.youtube.com/watch?v=bAUQy8YNJ_g",
+                    "https://www.youtube.com/shorts/Bl76A6jejOI",
+                    "https://www.youtube.com/shorts/uX0Y3iLz48w",
+                    "https://www.youtube.com/watch?v=tT_kILaEtmc"
+                ],
+                "order_index": 7
+            },
+            {
+                "title": "Take Full-Length Practice Tests",
+                "description": "Complete multiple full-length official PrepTests under exact exam conditions with breaks. Simulate the real testing environment closely. Regular mocks track progress and build endurance for test day.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=l-d1xuikiCM"
+                ],
+                "order_index": 8
+            },
+            {
+                "title": "Thoroughly Review Practice Tests and Drills",
+                "description": "Perform blind reviews of every mock and drill, analyzing correct and incorrect answers in detail. Maintain an error log to track patterns. This review process drives the biggest score improvements.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=je2D3JkFT80",
+                    "https://www.youtube.com/watch?v=zhYFEI1jM-Q",
+                    "https://www.youtube.com/watch?v=0UKTaTVKfOY",
+                    "https://www.youtube.com/watch?v=maLvYeWhzXY",
+                    "https://www.youtube.com/watch?v=Yi7xgPW443I"
+                ],
+                "order_index": 9
+            },
+            {
+                "title": "Target and Improve Weak Areas",
+                "description": "Use data from diagnostics and mocks to drill your weakest question types and sections intensively. Apply targeted strategies and monitor improvement. Addressing weaknesses prevents score drags and boosts overall performance.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=BGtgsK6Tmdk",
+                    "https://www.youtube.com/watch?v=DXhMp9J1oFA",
+                    "https://www.youtube.com/watch?v=M1d0_HhoBZc",
+                    "https://www.youtube.com/watch?v=6OOM92tWVMg",
+                    "https://www.youtube.com/watch?v=li9N-ZlBW14"
+                ],
+                "order_index": 10
+            },
+            {
+                "title": "Prepare for Argumentative Writing and Final Test Strategy",
+                "description": "Master the LSAT Argumentative Writing format, rubric, and essay structure. Practice test-day routines, anxiety management, and final revisions of key concepts. This ensures confidence, focus, and peak performance on exam day.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=RzAtXPFwuso",
+                    "https://www.youtube.com/shorts/j4IBp8_wq9I",
+                    "https://www.youtube.com/shorts/pssP1Ti8WGw",
+                    "https://www.youtube.com/watch?v=cuDL1-3LGKg",
+                    "https://www.youtube.com/watch?v=qJTEFeG67pI"
+                ],
+                "order_index": 11
+            }
+        ]
+    },
+    {
+        "exam_type": "mcat",
+        "title": "MCAT Preparation Roadmap: From Beginner to Exam-Ready",
+        "description": "A comprehensive step-by-step guide to master the MCAT, covering exam fundamentals, section-specific content, intensive practice, and strategic revision to achieve your target score.",
+        "nodes": [
+            {
+                "title": "Understand the MCAT Exam Format and Requirements",
+                "description": "Learn about the MCAT's structure, including the four sections, timing, scoring, and question types. This step establishes a clear foundation for your preparation journey and helps create a realistic study timeline.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=tevyoG_P8oQ",
+                    "https://www.youtube.com/watch?v=OkUX2U2fqwA",
+                    "https://www.youtube.com/watch?v=S_NPR8-3nv0",
+                    "https://www.youtube.com/watch?v=YPcJsBPTgiM",
+                    "https://www.youtube.com/watch?v=sJ-ZtU_kSxU"
+                ],
+                "order_index": 0
+            },
+            {
+                "title": "Master Core Biology Concepts",
+                "description": "Study essential biology topics such as cell structure, genetics, physiology, and evolution. Building a strong biology base is critical since it integrates heavily with biochemistry in the Bio/Biochem section.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=6wjks8JCEfI",
+                    "https://www.youtube.com/watch?v=oNJyulWFFck",
+                    "https://www.youtube.com/watch?v=jE2-wYAMTl4",
+                    "https://www.youtube.com/watch?v=r4cMjBDfhOo",
+                    "https://www.youtube.com/watch?v=EVI80hvfg3g"
+                ],
+                "order_index": 1
+            },
+            {
+                "title": "Build Biochemistry Foundations",
+                "description": "Focus on key biochemistry concepts including amino acids, enzymes, metabolic pathways like glycolysis and the TCA cycle. This knowledge bridges biology and chemistry for success in science sections.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=Zl1wDUt-ads",
+                    "https://www.youtube.com/watch?v=IzftPmw37xA",
+                    "https://www.youtube.com/watch?v=xLa5Gb3JaP0",
+                    "https://www.youtube.com/watch?v=TalEH_8k7Mg",
+                    "https://www.youtube.com/watch?v=vYefS8y_wS4"
+                ],
+                "order_index": 2
+            },
+            {
+                "title": "Strengthen General Chemistry Skills",
+                "description": "Review general chemistry fundamentals such as atomic structure, bonding, thermodynamics, and kinetics. These principles are essential for tackling the Chem/Phys section effectively.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=gzlVacEHVuw",
+                    "https://www.youtube.com/watch?v=OXIAs8p4mcY",
+                    "https://www.youtube.com/watch?v=DuIIMMiprBY",
+                    "https://www.youtube.com/watch?v=FaGiqrNI8g4",
+                    "https://www.youtube.com/watch?v=tqWkn1rw8HY"
+                ],
+                "order_index": 3
+            },
+            {
+                "title": "Master Organic Chemistry for MCAT",
+                "description": "Learn organic chemistry reactions, mechanisms, functional groups, and spectroscopy. Emphasis on understanding applications in biological contexts for Chem/Phys and Bio/Biochem.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=BcsoavC3CnA",
+                    "https://www.youtube.com/watch?v=kOg18YJUrNg",
+                    "https://www.youtube.com/watch?v=2w453yUmQwg",
+                    "https://www.youtube.com/watch?v=fTyf4e3qFDE",
+                    "https://www.youtube.com/watch?v=ilzKd_h-w9E"
+                ],
+                "order_index": 4
+            },
+            {
+                "title": "Grasp Physics Principles for MCAT",
+                "description": "Study physics topics including mechanics, energy, fluids, electricity, and waves with MCAT-relevant applications. This ensures quick problem-solving in the Chem/Phys section.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=rMPYiNMyrfE",
+                    "https://www.youtube.com/watch?v=ASn_mSsdn1Y",
+                    "https://www.youtube.com/watch?v=gSYoAFD_73g",
+                    "https://www.youtube.com/watch?v=tG5sRDDMCW4",
+                    "https://www.youtube.com/watch?v=fGcB1bR0bqg"
+                ],
+                "order_index": 5
+            },
+            {
+                "title": "Develop Critical Analysis and Reasoning Skills (CARS)",
+                "description": "Practice reading comprehension, argument analysis, and reasoning strategies specific to CARS passages. Consistent practice here is vital as CARS is a unique verbal reasoning section.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=q_I2WOZHVcA",
+                    "https://www.youtube.com/watch?v=7HcYPCNRpRo",
+                    "https://www.youtube.com/watch?v=HPtxecg1nxI",
+                    "https://www.youtube.com/watch?v=2G3NVtZiOjg",
+                    "https://www.youtube.com/watch?v=fjokj_9Y_Q4"
+                ],
+                "order_index": 6
+            },
+            {
+                "title": "Prepare Psychology and Sociology for MCAT",
+                "description": "Cover key psychology theories, social structures, and behavioral concepts. These form the core of the Psych/Soc section, focusing on real-world applications and societal influences.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=BhmFH1uvOLQ",
+                    "https://www.youtube.com/watch?v=jd-D-BRM_SQ",
+                    "https://www.youtube.com/watch?v=o4lpofIWM-E",
+                    "https://www.youtube.com/watch?v=eP-LcV0radQ",
+                    "https://www.youtube.com/watch?v=6NYyP6ADkPE"
+                ],
+                "order_index": 7
+            },
+            {
+                "title": "Practice Integrated Science Passages",
+                "description": "Work through passage-based questions that combine biology, chemistry, physics, and biochemistry. This builds the skill to synthesize knowledge across disciplines as tested on the MCAT.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=uTc6kuyYR2U"
+                ],
+                "order_index": 8
+            },
+            {
+                "title": "Take Full-Length Mock Tests",
+                "description": "Complete timed full-length practice exams regularly to simulate test day conditions. This develops stamina, timing, and overall exam endurance while revealing performance trends.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=vyXC1AYMA-Q",
+                    "https://www.youtube.com/watch?v=hySkYfFYjPw",
+                    "https://www.youtube.com/watch?v=OTbUSwfDBnY",
+                    "https://www.youtube.com/watch?v=fPvFQsIa_h4",
+                    "https://www.youtube.com/watch?v=ldgOtHtkkSE"
+                ],
+                "order_index": 9
+            },
+            {
+                "title": "Final Revision, Weakness Improvement, and Exam Strategy",
+                "description": "Target remaining weak areas with focused drills, conduct high-yield reviews, refine time management, and prepare exam-day logistics and mindset for optimal performance.",
+                "video_links": [
+                    "https://www.youtube.com/watch?v=Hsk_oXUMGo0",
+                    "https://www.youtube.com/watch?v=SGxSAUufLoI",
+                    "https://www.youtube.com/watch?v=FeAFDgl3WOQ",
+                    "https://www.youtube.com/watch?v=4iZTKI9UtMw",
+                    "https://www.youtube.com/watch?v=Se6poLI1pxw"
+                ],
+                "order_index": 10
+            }
+        ]
+    }
+]
